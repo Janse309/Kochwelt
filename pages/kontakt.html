@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kochwelt - Kontakt</title>
+    <link rel="icon" href="../img/logo_small.png" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../styles/style_kontakt.css">
+    <link rel="stylesheet" href="../assets/fonts-raleway/fonts-raleway.css" />
+    <script src="../nav-bar.js"></script>
+    <script src="../script_kontakt.js"></script>
+</head>
+
+
+
+<body>
+    <header class="full-width">
+        <div class="content-limitation header-container">
+
+            <a href="../index.html">
+                <img class="header-footer-logo" src="../img/logo.png" alt="Kochwelt Logo" />
+            </a>
+
+            <nav class="content-nav">
+                <ul class="nav_items menu-icon">
+                    <li class="hideOnMobile"><a href="../index.html">Start</a></li>
+                    <li class="hideOnMobile"><a href="rezept-des-tages.html">Rezept des Tages</a></li>
+                    <li class="hideOnMobile"><a href="kontakt.html">Kontakt</a></li>
+                    <li class="hideOnMobile"><a href="impressum.html">Impressum</a></li>
+                    <li class="hiddenFullSize" onclick="showSidebar()">
+                        <img src="../img/menu-icon.svg" alt="Menu Button">
+                    </li>
+                </ul>
+
+                <ul class="sidebar">
+                    <!-- <li onclick="hideSidebar()"><a href="#"><img src="../img/close.svg" alt="Close Button"></a></li> -->
+                    <li><a href="../index.html">Start</a></li>
+                    <li><a href="rezept-des-tages.html">Rezept des Tages</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                    <li><a href="impressum.html">Impressum</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-kontakt">
+
+        <form onsubmit="sendMail(event)" class="kontakt-container">
+            <h2>Kontaktiere uns</h2>
+            <label for="Name">Dein Name</label>
+            <input class="input-field" type="text" name="name" required>
+
+            <label for="Email">Deine E-Mail</label>
+            <input class="input-field" type="email" name="email" required>
+
+            <label for="Nachricht">Deine Nachricht:</label>
+            <textarea class="input-field2" name="message"></textarea>
+
+            <div class="container-button">
+                <button type="submit" class="button">Abschicken</button>
+            </div>
+        </form>
+
+        <div 
+            id="successBox" class="success-box">
+        </div>
+
+    </main>
+
+
+
+   <footer class="full-width">
+    <div class="content-limitation footer-container">
+      <a class="hideOnHandy" href="../index.html">
+        <img class="header-footer-logo" src="../img/logo_kochwelt_ weiss.png" alt="Kochwelt Logo" />
+      </a>
+
+      <a class="displayMobile" href="../index.html">
+        <img class="header-footer-logo" src="../img/logo_small.png" alt="Kochwelt Logo" />
+      </a>
+
+      <div aria-label="Social Media Links" class="socialmedia-container">
+        <a target="_blank" href="https://www.facebook.com/?locale=de_DE">
+          <img class="footer-socialmedia" src="../img/facebook.png" alt="facebook" />
+        </a>
+        <a target="_blank" href="https://www.instagram.com/">
+          <img class="footer-socialmedia" src="../img/insta.png" alt="instagram" />
+        </a>
+        <a target="_blank" href="https://x.com/?lang=de">
+          <img class="footer-socialmedia" src="../img/twitter.png" alt="twitter" />
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+
+
+</html>

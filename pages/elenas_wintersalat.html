@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kochwelt - Elena Wintersalat</title>
+    <link rel="icon" href="../img/logo_small.png" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../styles/style_recipe.css">
+    <link rel="stylesheet" href="../assets/fonts-raleway/fonts-raleway.css">
+    <script src="../nav-bar.js"></script>
+    <script src="../spagetthi_script.js" defer></script>
+    
+    
+
+</head>
+
+<body>
+    <header class="full-width">
+        <div class="content-limitation header-container">
+
+            <a href="../index.html">
+                <img class="header-footer-logo" src="../img/logo.png" alt="Kochwelt Logo" />
+            </a>
+
+            <nav class="content-nav">
+                <ul class="nav_items menu-icon">
+                    <li class="hideOnMobile"><a href="../index.html">Start</a></li>
+                    <li class="hideOnMobile"><a href="rezept-des-tages.html">Rezept des Tages</a></li>
+                    <li class="hideOnMobile"><a href="kontakt.html">Kontakt</a></li>
+                    <li class="hideOnMobile"><a href="impressum.html">Impressum</a></li>
+                    <li class="hiddenFullSize" onclick="showSidebar()">
+                        <img src="../img/menu-icon.svg" alt="Menu Button">
+                    </li>
+                </ul>
+
+                <ul class="sidebar">
+                    <!-- <li onclick="hideSidebar()"><a href="#"><img src="../img/close.svg" alt="Close Button"></a></li> -->
+                    <li><a href="../index.html">Start</a></li>
+                    <li><a href="rezept-des-tages.html">Rezept des Tages</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                    <li><a href="impressum.html">Impressum</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="content-limitation">
+        <section>
+            <h1>Elenas Wintersalat</h1>
+            <img 
+                class="headline-picture" 
+                src="../img/elena_wintersalat.png" 
+                alt="Bild eines Salates"
+            />
+            <div class="generally-recipe-information-container">
+                <div class="generally-recipe-information-item" >
+                    <img 
+                        class="icon" 
+                        src="../img/clock-regular.svg" 
+                        alt="Uhr-Icon"
+                    />
+                    45 Min.
+                </div>
+                <div class="generally-recipe-information-item" >
+                    <img 
+                        class="icon" 
+                        src="../img/brain-solid.svg" 
+                        alt="Gehirn-Icon"
+                    />
+                    simpel
+                </div>
+                <div class="generally-recipe-information-item" >
+                    <img 
+                        class="icon" 
+                        src="../img/calendar-alt-regular.svg" 
+                        alt="Kalender-Icon"
+                    />
+                    22.01.2026
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Zutaten</h2>
+
+            <div class="ingredients-calculation-container">
+                Zutaten für
+                <input type="number" id="portion-input" value="4" min="1" max="15">
+                <button onclick="calculatePortions()">Portionen</button>
+            </div>
+            <table id="ingredients-table">
+                <tr>
+                    <td data-base="1" data-unit="">1 Chinakohl</td>
+                </tr>
+                <tr>
+                    <td data-base="2" data-unit="">2 Orangen</td>
+                </tr>
+                <tr>
+                    <td data-base="2" data-unit="">2 Birnen</td>
+                </tr>
+                <tr>
+                    <td data-base="1" data-unit="">1 Apfel</td>
+                </tr>
+                <tr>
+                    <td data-base="4" data-unit="EL">4 EL Joghurt</td>    
+                </tr>
+                <tr>
+                    <td data-base="2" data-unit="EL">2 EL Orangensaft</td>
+                </tr>
+                <tr>
+                    <td data-base="1" data-unit="">Currypulver, Salz und Pfeffer</td>
+                </tr>
+                <tr>
+                    <td data-base="1" data-unit="">Nüsse (z.B. Walnüsse)</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Zubereitung</h2>
+            <div class="generally-recipe-information-container">
+                <div class="generally-recipe-information-item" >
+                    <img 
+                        class="icon" 
+                        src="../img/clock-regular.svg" 
+                        alt="Uhr-Icon"
+                    />
+                    ca. 15 Minuten
+                </div>
+                <div class="generally-recipe-information-item" >
+                    <img 
+                        class="icon" 
+                        src="../img/clock-regular.svg" 
+                        alt="Uhr-Icon"
+                    />
+                    Gesamtzeit ca. 45 Minuten
+                </div>
+            </div>
+            <p class="preparation-text">
+                In einer großen Schüssel Joghurt, Orangensaft und Gewürze verrühren.
+                Danach den Chinakohl in dünne Streifen schneiden, waschen und in die Schüssel geben.
+                Im Anschluss das gewaschene Obst klein schneiden und ebenfalls mit dem Salat vermischen.<br>
+                Den Salat 30 Minuten im Kühlschrank ziehen lassen.<br>
+                Vor dem Servieren nochmals abschmecken und mit gehackten Nüssen garnieren.<br>
+                Guten Appetit!
+            </p> 
+        </section>
+
+        <section>
+            <h3 class="h3-padding-top">Rezept erstellt von</h3>
+            <div class="recipe-responsible">
+                <img 
+                    class="profile-picture" 
+                    src="../img/elena_avatar.png" 
+                    alt="Profilbild von Elena"
+                />
+                <span class="name">Elena</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="full-width">
+    <div class="content-limitation footer-container">
+      <a class="hideOnHandy" href="../index.html">
+        <img class="header-footer-logo" src="../img/logo_kochwelt_ weiss.png" alt="Kochwelt Logo" />
+      </a>
+
+      <a class="displayMobile" href="../index.html">
+        <img class="header-footer-logo" src="../img/logo_small.png" alt="Kochwelt Logo">
+      </a>
+
+      <div aria-label="Social Media Links" class="socialmedia-container">
+        <a target="_blank" href="https://www.facebook.com/?locale=de_DE">
+          <img class="footer-socialmedia" src="../img/facebook.png" alt="facebook" />
+        </a>
+        <a target="_blank" href="https://www.instagram.com/">
+          <img class="footer-socialmedia" src="../img/insta.png" alt="instagram" />
+        </a>
+        <a target="_blank" href="https://x.com/?lang=de">
+          <img class="footer-socialmedia" src="../img/twitter.png" alt="twitter" />
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
