@@ -1,13 +1,3 @@
-const ingredients = [
-  { id: "potato", base: 400 },
-  { id: "feta", base: 100 },
-  { id: "onien", base: 0.5, comma: true },
-  { id: "red-paprika", base: 1 },
-  { id: "creme-light", base: 1 },
-  { id: "eggs", base: 2 },
-  { id: "oil", base: 1 },
-];
-
 document.addEventListener('DOMContentLoaded', () => {
   calcuateByPressEnter();
 })
@@ -17,7 +7,7 @@ function calculateAmount() {
   const portionSize = Number(input.value);
   if (!isValidPortionSize(portionSize)) return showErrMsg(input); // Validierung: 1 bis 20, ganze Zahlen
   clearErrMsg(input);
-  ingredients.forEach((item) => {
+  panFriedPotatoes.forEach((item) => {
     const element = document.getElementById(item.id);
     if (!element) return;
     element.textContent = item.base * portionSize;
