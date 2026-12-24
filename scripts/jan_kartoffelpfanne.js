@@ -16,7 +16,7 @@ function calculateAmount() {
   const input = document.getElementById("input-amount");
   const portionSize = Number(input.value);
   if (!isValidPortionSize(portionSize)) return showErrMsg(input); // Validierung: 1 bis 20, ganze Zahlen
-  clearErrMsg();
+  clearErrMsg(input);
   ingredients.forEach((item) => {
     const element = document.getElementById(item.id);
     if (!element) return;
@@ -47,8 +47,7 @@ function showErrMsg(input) {
   if (hint) hint.textContent = "Bitte gib eine Zahl von 1 bis 20 ein.";
 }
 
-function clearErrMsg() {
-  const input = document.getElementById("input-amount");
+function clearErrMsg(input) {
   const hint = document.getElementById("input-hint");
   input.setCustomValidity("");
   if (hint) hint.textContent = "";
