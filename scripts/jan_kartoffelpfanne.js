@@ -24,6 +24,16 @@ function calculateAmount() {
   });
 }
 
+function calcuateByPressEnter() {
+  const input = document.getElementById("input-amount");
+  input.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') {
+      event.preventDefault();
+      calculateAmount();
+    }
+  });
+}
+
 function isValidPortionSize() {
   const input = document.getElementById("input-amount");
   const portionSize = Number(input.value);
@@ -43,14 +53,4 @@ function clearErrMsg() {
   const hint = document.getElementById("input-hint");
   input.setCustomValidity("");
   if (hint) hint.textContent = "";
-}
-
-function calcuateByPressEnter() {
-  const input = document.getElementById("input-amount");
-  input.addEventListener('keydown', (event) => {
-    if (event.key === 'Enter') {
-      event.preventDefault();
-      calculateAmount();
-    }
-  });
 }
